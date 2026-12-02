@@ -43,6 +43,15 @@ dsh plugin --profile web add @feiyufeiyufeiyu/dsh-chat-scroll-lock
 - 权限：只监听对话 DOM 的渲染变化并加角标，不联网、不写文件、不改 DSH 自身文件
 - 已知限制：通过 DSH 内部 `data-chat-*` 属性识别「过程插话 / 最终回答」，DSH 升级若改动这些属性，角标和钉住会暂时失效，等插件适配
 
+## 💬 用得顺不顺？跟小鲸鱼说说
+
+装了之后有任何想法，直接到仓库开个小 Issue，惊鸿客会收到提醒：
+
+- 想让角标换个表情、跳转换个手感、加新玩法 → [提个 Issue](https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock/issues/new)
+- 角标没出现、按钮点了没反应 → 也提 Issue，顺手带上 DSH 版本和系统，好排查
+
+你的每一条意见小鲸鱼都会认真看～
+
 ## 本地开发
 
 ```bash
