@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Little Whale Markers · hop back to the answer",
+    "description": "Little whale friends keep company while you read long replies~ In-between remarks get a fluffy little rice bowl on the first line, while the real final answer gets a bright blue whale that stays snugly pinned at the top of the chat, never pushed away by later messages. The pinned line carries a tiny Jump button: tap to zip back to the start of the answer; if you're already there, it playfully hops to the end instead, so it always responds. Perfect for spotting which line is a quick remark and which is the whale's proper answer during long replies and tool-call chains~",
+    "detail": "docs/DETAIL.md"
+  }
+}

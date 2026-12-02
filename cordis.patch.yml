@@ -1,0 +1,3 @@
+- insert:
+    - id: chat-scroll-lock
+      name: '@local/dsh-chat-scroll-lock'

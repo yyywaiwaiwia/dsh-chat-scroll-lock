@@ -1,0 +1,68 @@
+{
+  "name": "@feiyufeiyufeiyu/dsh-chat-scroll-lock",
+  "version": "4.0.1",
+  "type": "module",
+  "scripts": {
+    "check": "node --check index.js && node --check client.js"
+  },
+  "description": "Two markers on the flow: a bowl of rice marks each in-between remark the agent makes while tools run, and a big blue whale marks the first line of the final answer, which also pins to the top of the chat viewport.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "plugin",
+    "chat",
+    "scroll",
+    "scroll-lock",
+    "marker",
+    "whale",
+    "rice",
+    "sticky",
+    "jump",
+    "first-line",
+    "agent",
+    "首行",
+    "角标",
+    "鲸鱼"
+  ],
+  "homepage": "https://www.npmjs.com/package/@feiyufeiyufeiyu/dsh-chat-scroll-lock",
+  "bugs": { "url": "https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock/issues" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock.git"
+  },
+  "author": "feiyufeiyufeiyu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "market-index.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

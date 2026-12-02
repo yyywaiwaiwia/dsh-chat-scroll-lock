@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Little Whale Markers plugin index",
+    "zh": "小鲸鱼角标插件索引"
+  },
+  "description": {
+    "en": "Fluffy rice bowls, bright little whales, a pinned answer line and a cheerful jump button for DeepSeek Harness.",
+    "zh": "DeepSeek Harness 里软软的小米饭碗、蓝盈盈的小鲸鱼、钉住的回答首行和俏皮的一键跳转～"
+  },
+  "metadata": {
+    "categories": {
+      "chat-ui": {
+        "title": { "en": "Chat UI", "zh": "对话界面" }
+      },
+      "navigation": {
+        "title": { "en": "Navigation", "zh": "滚动定位" }
+      },
+      "visual-marker": {
+        "title": { "en": "Visual markers", "zh": "视觉角标" }
+      }
+    },
+    "labels": {
+      "whale": {
+        "title": { "en": "Whale", "zh": "鲸鱼" }
+      },
+      "rice": {
+        "title": { "en": "Rice", "zh": "白米饭" }
+      },
+      "sticky": {
+        "title": { "en": "Sticky", "zh": "钉住" }
+      },
+      "jump": {
+        "title": { "en": "Jump", "zh": "跳转" }
+      },
+      "theme-aware": {
+        "title": { "en": "Theme aware", "zh": "主题适配" }
+      }
+    },
+    "sortKeys": {
+      "recent": {
+        "title": { "en": "Recently published", "zh": "最近发布" },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@feiyufeiyufeiyu/dsh-chat-scroll-lock",
+      "title": { "en": "Little Whale Markers · hop back to the answer", "zh": "小鲸鱼角标 · 一键回到回答开头" },
+      "description": {
+        "en": "Little whale friends keep company while you read long replies~ In-between remarks get a fluffy little rice bowl on the first line, while the real final answer gets a bright blue whale that stays snugly pinned at the top of the chat, never pushed away by later messages. The pinned line carries a tiny Jump button: tap to zip back to the start of the answer; if you're already there, it playfully hops to the end instead, so it always responds. Perfect for spotting which line is a quick remark and which is the whale's proper answer during long replies and tool-call chains~",
+        "zh": "小鲸鱼来陪你读长回答啦～ 中途插话的首行蹲着一只白白软软的小米饭碗，真正的最终回答首行则趴着一只蓝盈盈的小鲸鱼，还会乖乖钉在聊天窗口顶部、不被后面的内容顶走。钉住的那行带着一颗「转到」小按钮：点一下嗖地回到回答开头；要是你已经在开头了，它就调皮地跳到末尾，保证每次点都有反应。长回答、连串工具调用时，一眼分清哪句是插话、哪句是小鲸鱼的正经回答～"
+      },
+      "icon": "icon.svg",
+      "author": "feiyufeiyufeiyu",
+      "homepage": "https://www.npmjs.com/package/@feiyufeiyufeiyu/dsh-chat-scroll-lock",
+      "repository": {
+        "url": "https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock"
+      },
+      "metadata": {
+        "category": "chat-ui",
+        "keywords": [
+          "dsh", "deepseek-harness", "dsh-plugin", "chat", "chat-ui", "scroll", "scroll-lock",
+          "marker", "whale", "rice", "first-line", "sticky", "pin", "jump", "navigation",
+          "theme-aware", "agent", "首行", "角标", "鲸鱼", "白米饭", "钉住", "转到", "滚动"
+        ],
+        "labels": ["whale", "rice", "sticky", "jump", "theme-aware"],
+        "sortKeys": { "recent": 4 }
+      },
+      "versions": [
+        {
+          "version": "4.0.1",
+          "publishTimestamp": 1796224637,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.5" }
+        },
+        {
+          "version": "4.0.0",
+          "publishTimestamp": 1796222845,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.5" }
+        }
+      ]
+    }
+  ]
+}
