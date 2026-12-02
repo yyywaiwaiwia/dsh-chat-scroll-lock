@@ -31,10 +31,10 @@ https://unpkg.com/@feiyufeiyufeiyu/dsh-chat-scroll-lock/market-index.json
 **方式二：命令行**
 
 ```bash
-dsh plugin --profile desktop add @feiyufeiyufeiyu/dsh-chat-scroll-lock@4.0.1
+dsh plugin --profile web add @feiyufeiyufeiyu/dsh-chat-scroll-lock
 ```
 
-（`-profile` 按你实际使用的 profile 名调整；`desktop` 是桌面客户端常用名。）
+（想锁死版本：`dsh plugin --profile web add @feiyufeiyufeiyu/dsh-chat-scroll-lock@4.0.1`；`-profile` 按你实际使用的 profile 名调整。）
 
 ## 兼容与分类
 
