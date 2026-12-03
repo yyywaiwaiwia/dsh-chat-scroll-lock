@@ -53,8 +53,8 @@
         "zh": "小鲸鱼来陪你读长回答啦～ 中途插话的首行蹲着一只白白软软的小米饭碗，真正的最终回答首行则趴着一只蓝盈盈的小鲸鱼，还会乖乖钉在聊天窗口顶部、不被后面的内容顶走。钉住的那行带着一颗「转到」小按钮：点一下嗖地回到回答开头；要是你已经在开头了，它就调皮地跳到末尾，保证每次点都有反应。长回答、连串工具调用时，一眼分清哪句是插话、哪句是小鲸鱼的正经回答～"
       },
       "icon": "icon.svg",
-      "author": "feiyufeiyufeiyu",
-      "homepage": "https://www.npmjs.com/package/@feiyufeiyufeiyu/dsh-chat-scroll-lock",
+      "author": "yyywaiwaiwia",
+      "homepage": "https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock#readme",
       "repository": {
         "url": "https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock"
       },
@@ -69,6 +69,12 @@
         "sortKeys": { "recent": 4 }
       },
       "versions": [
+        {
+          "version": "4.0.2",
+          "publishTimestamp": 1796323390,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.5" }
+        },
         {
           "version": "4.0.1",
           "publishTimestamp": 1796224637,
