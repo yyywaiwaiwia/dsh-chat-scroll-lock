@@ -1,6 +1,6 @@
 {
   "name": "@feiyufeiyufeiyu/dsh-chat-scroll-lock",
-  "version": "4.0.1",
+  "version": "4.0.2",
   "type": "module",
   "scripts": {
     "check": "node --check index.js && node --check client.js"
@@ -26,13 +26,13 @@
     "角标",
     "鲸鱼"
   ],
-  "homepage": "https://www.npmjs.com/package/@feiyufeiyufeiyu/dsh-chat-scroll-lock",
+  "homepage": "https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock#readme",
   "bugs": { "url": "https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock/issues" },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yyywaiwaiwia/dsh-chat-scroll-lock.git"
   },
-  "author": "feiyufeiyufeiyu",
+  "author": { "name": "yyywaiwaiwia", "url": "https://github.com/yyywaiwaiwia" },
   "license": "MIT",
   "engines": {
     "node": ">=20",
