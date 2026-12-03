@@ -34,7 +34,7 @@ https://unpkg.com/@feiyufeiyufeiyu/dsh-chat-scroll-lock/market-index.json
 dsh plugin --profile web add @feiyufeiyufeiyu/dsh-chat-scroll-lock
 ```
 
-（想锁死版本：`dsh plugin --profile web add @feiyufeiyufeiyu/dsh-chat-scroll-lock@4.0.1`；`-profile` 按你实际使用的 profile 名调整。）
+（想锁死版本：`dsh plugin --profile web add @feiyufeiyufeiyu/dsh-chat-scroll-lock@4.0.2`；`-profile` 按你实际使用的 profile 名调整。）
 
 ## 兼容与分类
 
